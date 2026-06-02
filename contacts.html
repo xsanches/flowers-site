@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты - Каталог цветов</title>
+    <link rel="stylesheet" href="style-contacts.css">
+</head>
+<body>
+
+    <div class="contact-container">
+        <!-- Блок с информацией -->
+        <div class="contact-info">
+            <h2>Свяжитесь с нами</h2>
+            <p class="subtitle">Мы всегда рады помочь вам создать идеальный букет</p>
+            
+            <div class="info-item">
+                <span class="icon">📍</span>
+                <div>
+                    <h3>Наш адрес</h3>
+                    <p>г. Истра, п. Глебовский, ул. Микрорайон, д. 23, офис 2</p>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <span class="icon">📞</span>
+                <div>
+                    <h3>Телефон</h3>
+                    <p>+7 (999) 123-45-69</p>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <span class="icon">✉️</span>
+                <div>
+                    <h3>E-mail</h3>
+                    <p>info@flower-tale.ru</p>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <span class="icon">⏰</span>
+                <div>
+                    <h3>Режим работы</h3>
+                    <p>Пн-Сб: с 09:00 до 21:00</p>
+                    <p>Вс: с 10:00 до 18:00</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Блок с формой связи -->
+        <div class="contact-form">
+            <h2>Напишите нам</h2>
+            <form action="#" method="POST">
+                <div class="form-group">
+                    <label for="name">Ваше имя</label>
+                    <input type="text" id="name" name="name" placeholder="Иван Иванов" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Ваш E-mail</label>
+                    <input type="email" id="email" name="email" placeholder="example@mail.ru" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Сообщение</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Какое событие вы планируете? Какие цветы вам нравятся?" required></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Отправить сообщение</button>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>

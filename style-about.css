@@ -1,0 +1,247 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+font-family: 'Segoe UI', 'Georgia', 'Times New Roman', serif;
+line-height: 1.6;
+color: #4a4a4a;
+background-color: #fff9f7;
+}
+
+.about-section {
+padding: 80px 20px;
+background: linear-gradient(135deg, #fff9f7 0%, #fff0ec 100%);
+}
+
+.container {
+max-width: 1200px;
+margin: 0 auto;
+padding: 0 20px;
+}
+
+/* Заголовок секции */
+.section-header {
+text-align: center;
+margin-bottom: 60px;
+}
+
+.section-title {
+font-size: 42px;
+font-weight: 600;
+color: #d14b6b;
+letter-spacing: 1px;
+margin-bottom: 15px;
+position: relative;
+display: inline-block;
+}
+
+.section-divider {
+width: 80px;
+height: 3px;
+background: linear-gradient(90deg, #e8a5b5, #d14b6b);
+margin: 15px auto;
+border-radius: 2px;
+}
+
+.section-subtitle {
+font-size: 18px;
+color: #a36b7a;
+font-style: italic;
+}
+
+/* Основной контент - две колонки */
+.about-content {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 50px;
+margin-bottom: 70px;
+align-items: center;
+}
+
+.about-text h3 {
+font-size: 28px;
+color: #5a3d41;
+margin-bottom: 20px;
+font-weight: 500;
+}
+
+.about-text p {
+font-size: 16px;
+color: #6b5a5e;
+margin-bottom: 20px;
+line-height: 1.7;
+}
+
+/* Сетка преимуществ */
+.features-grid {
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 25px;
+margin-top: 35px;
+}
+
+.feature-item {
+background: white;
+padding: 20px 15px;
+border-radius: 16px;
+text-align: center;
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+border: 1px solid #ffe0e5;
+}
+
+.feature-item:hover {
+transform: translateY(-5px);
+box-shadow: 0 12px 25px rgba(209, 75, 107, 0.1);
+border-color: #f5c2cd;
+}
+
+.feature-icon {
+font-size: 36px;
+margin-bottom: 12px;
+}
+
+.feature-item h4 {
+font-size: 18px;
+color: #d14b6b;
+margin-bottom: 8px;
+}
+
+.feature-item p {
+font-size: 13px;
+color: #8e7a7e;
+margin-bottom: 0;
+}
+
+/* Изображение */
+.about-image {
+position: relative;
+border-radius: 24px;
+overflow: hidden;
+box-shadow: 0 20px 35px -10px rgba(0,0,0,0.15);
+}
+
+.about-image img {
+width: 100%;
+height: auto;
+display: block;
+transition: transform 0.5s ease;
+}
+
+.about-image:hover img {
+transform: scale(1.02);
+}
+
+.image-caption {
+position: absolute;
+bottom: 20px;
+left: 20px;
+background: rgba(255,255,255,0.9);
+padding: 6px 15px;
+border-radius: 30px;
+font-size: 13px;
+color: #d14b6b;
+font-weight: 500;
+backdrop-filter: blur(5px);
+}
+
+/* Блок с миссией */
+.mission-block {
+background: #ffffffd9;
+border-radius: 30px;
+padding: 40px 50px;
+text-align: center;
+max-width: 850px;
+margin: 0 auto;
+border-left: 5px solid #d14b6b;
+box-shadow: 0 8px 20px rgba(0,0,0,0.03);
+}
+
+.mission-text {
+font-size: 20px;
+font-style: italic;
+color: #5a3d41;
+line-height: 1.5;
+margin-bottom: 15px;
+quotes: "«" "»";
+}
+
+.mission-text::before {
+content: "«";
+font-size: 28px;
+color: #d14b6b;
+margin-right: 5px;
+}
+
+.mission-text::after {
+content: "»";
+font-size: 28px;
+color: #d14b6b;
+margin-left: 5px;
+vertical-align: top;
+}
+
+.mission-author {
+font-size: 14px;
+color: #a36b7a;
+letter-spacing: 1px;
+font-weight: 500;
+}
+
+/* Адаптивность для планшетов и телефонов */
+@media (max-width: 992px) {
+.about-content {
+grid-template-columns: 1fr;
+gap: 40px;
+}
+
+.section-title {
+font-size: 36px;
+}
+
+.about-text h3 {
+font-size: 24px;
+}
+}
+
+@media (max-width: 768px) {
+.about-section {
+padding: 60px 15px;
+}
+
+.features-grid {
+grid-template-columns: 1fr;
+gap: 15px;
+}
+
+.mission-block {
+padding: 30px 25px;
+}
+
+.mission-text {
+font-size: 18px;
+}
+}
+
+@media (max-width: 480px) {
+.section-title {
+font-size: 28px;
+}
+
+.section-subtitle {
+font-size: 16px;
+}
+
+.about-text h3 {
+font-size: 22px;
+}
+
+.image-caption {
+font-size: 11px;
+bottom: 10px;
+left: 10px;
+}
+}

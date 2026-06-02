@@ -1,0 +1,173 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', 'Georgia', serif;
+    background-color: #fff9f7;
+    color: #4a4a4a;
+}
+
+/* Меню */
+.menu {
+    background-color: #e0879c;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+
+.menu ul {
+    display: flex;
+    justify-content: flex-start;
+    margin: 0;
+    padding: 0;
+    padding-left: 30px;
+}
+
+.menu li {
+    display: inline-block;
+}
+
+.menu a {
+    color: #fff;
+    display: block;
+    padding: 15px 20px;
+    text-decoration: none;
+}
+
+.menu a:hover {
+    background-color: #c06d82;
+}
+
+/* Контейнер */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Заголовок страницы */
+.page-header {
+    background: linear-gradient(135deg, #fce4ec, #ffe0e6);
+    padding: 50px 20px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.page-header h1 {
+    font-size: 42px;
+    color: #d14b6b;
+    margin-bottom: 10px;
+}
+
+.page-header p {
+    font-size: 18px;
+    color: #a36b7a;
+}
+
+/* Сетка карточек */
+.roses-section {
+    padding: 20px 0 60px;
+}
+
+.roses-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 30px;
+    margin-bottom: 60px;
+}
+
+/* Карточка */
+.rose-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+    border: 1px solid #f5e0e5;
+}
+
+.rose-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(209, 75, 107, 0.1);
+}
+
+.rose-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.rose-info {
+    padding: 20px;
+}
+
+.rose-info h3 {
+    font-size: 22px;
+    color: #5a3d41;
+    margin-bottom: 5px;
+}
+
+.latin {
+    font-size: 12px;
+    font-style: italic;
+    color: #b8929b;
+    margin-bottom: 12px;
+}
+
+.desc {
+    font-size: 14px;
+    color: #7a686c;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.price {
+    font-size: 24px;
+    font-weight: 700;
+    color: #d14b6b;
+    margin-bottom: 15px;
+}
+
+.detail-btn {
+    width: 100%;
+    background: #fff5f2;
+    border: 1px solid #f0c5cf;
+    padding: 12px;
+    border-radius: 40px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #d14b6b;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-family: inherit;
+}
+
+.detail-btn:hover {
+    background: #d14b6b;
+    border-color: #d14b6b;
+    color: white;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .menu ul {
+        padding-left: 15px;
+    }
+    
+    .menu a {
+        padding: 12px 15px;
+    }
+    
+    .page-header h1 {
+        font-size: 32px;
+    }
+    
+    .roses-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
